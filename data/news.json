@@ -1,5 +1,73 @@
 [
   {
+    "id": "b488a3593ed7c111147fc601761ee873330930efcaa346d5f946c13dae596f17",
+    "sourceId": "vg",
+    "sourceName": "Világgazdaság",
+    "tier": "press",
+    "title": "Fellélegezhetnek az élettársak: nem zárja ki őket a kormány új programja – nekik is jár a kedvezmény, de csak, ha ez szerepel a lakcímkártyán",
+    "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/wekerle-plusz-kedvezmenyes-hitel-elettarask-igenyles",
+    "publishedAt": "2026-11-30T17:07:00.000Z",
+    "fetchedAt": "2026-11-30T17:11:47.064Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
+    "id": "5fd9d4cbf41247780635f2703e5d4d35be4e96dd45eadf47f013a44ca21f6a45",
+    "sourceId": "penzcentrum",
+    "sourceName": "Pénzcentrum",
+    "tier": "press",
+    "title": "Fontos könnyítés jön a támogatott lakáshitelnél: rengeteg magyar párnak kedvezhet az új szabály",
+    "url": "https://www.penzcentrum.hu/otthon/20261130/fontos-konnyites-jon-a-tamogatott-lakashitelnel-rengeteg-magyar-parnak-kedvezhet-az-uj-szabaly-1209956",
+    "publishedAt": "2026-11-30T16:02:00.000Z",
+    "fetchedAt": "2026-11-30T17:11:47.064Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
+    "id": "f661600577320b909e9b17cdad04f1608dbd0046bd19394bbbd3db8d4dbd8071",
+    "sourceId": "bankmonitor",
+    "sourceName": "Bankmonitor",
+    "tier": "press",
+    "title": "Ki minősül Wekerle Plusznál élettársnak? A minisztérium megválaszolta ezt a kérdést",
+    "url": "https://bankmonitor.hu/mediatar/cikk/ki-minosul-wekerle-plusznal-elettarsnak-a-miniszterium-megvalaszolta-ezt-a-kerdest/",
+    "publishedAt": "2026-11-30T11:52:00.000Z",
+    "fetchedAt": "2026-11-30T17:11:47.064Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
+    "id": "ea653315b78886bd0a4a7eb32bdf62655b23da352dc3b50ef03b9dc7089fc997",
+    "sourceId": "telex",
+    "sourceName": "Telex",
+    "tier": "press",
+    "title": "Megérkezett a piaci kijózanodás: mire elég a Wekerle Plusz 2027-ben?",
+    "url": "https://telex.hu/g7/tamogatott-tartalom/2026/11/30/megerkezett-a-piaci-kijozanodas-mire-eleg-a-wekerle-plusz-2027-ben",
+    "publishedAt": "2026-11-30T10:00:59.000Z",
+    "fetchedAt": "2026-11-30T17:11:47.064Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "711271d9b5b001b3a75e329fb342959efbc176b65cf988d5535eb6030bbae93d",
     "sourceId": "vg",
     "sourceName": "Világgazdaság",
