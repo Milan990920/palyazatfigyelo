@@ -1,5 +1,22 @@
 [
   {
+    "id": "6e0335bd5ab2587ef44c88b86e4da90249c27399ce5ee61e88f9ea46b9f97d12",
+    "sourceId": "vg",
+    "sourceName": "Világgazdaság",
+    "tier": "press",
+    "title": "Kivégezte a lakásvásárlást a Tisza, kiderült: ennyire futja a magyaroknak Otthon Start nélkül, Wekerle Plusszal",
+    "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/otthon-start-kivegezte-a-lakasvasarlast-a-tisza-wekerle",
+    "publishedAt": "2026-12-01T11:20:03.000Z",
+    "fetchedAt": "2026-12-02T00:03:03.043Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "b488a3593ed7c111147fc601761ee873330930efcaa346d5f946c13dae596f17",
     "sourceId": "vg",
     "sourceName": "Világgazdaság",
