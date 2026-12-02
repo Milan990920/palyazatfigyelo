@@ -143,10 +143,27 @@ A hírfigyelő önállóan futtatható:
 node scripts/watch.mjs
 ```
 
+## EMIT felmérő (`emit/`)
+
+Energiamegtakarítási intézkedési terv (EMIT) helyszíni felmérő PWA, ugyanabból a GitHub Pages-
+telepítésből érhető el: `https://<felhasznalo>.github.io/palyazatfigyelo/emit/`.
+
+- Telefonon Chrome-ban nyissa meg, majd a menüből: *Hozzáadás a kezdőképernyőhöz*.
+- Internet nélkül is fut (service worker). Az adatok a készüléken maradnak (IndexedDB), szerverre nem mennek.
+- Kimenet: **Word (.docx)** a 4.1 szakasz (alapadatok, műszaki adatok, mérők, energia) alapján.
+  A Word-fájl az `emit/vendor/docx.iife.js` (docx npm csomag) segítségével készül, külső hálózat nélkül.
+- **Munkafájl** (`EMIT-munkafajl_…json`): a felmérés mentése, másik eszközön a *Betöltés fájlból* gombbal tölthető vissza.
+- Ebben a verzióban: az 1–7. szakasz mezői, Word-export, munkafájl, hiánylista és figyelmeztetések.
+  Még nincs: fotók, az energetikus (8–13.) szakaszai, az intézkedési katalógus és a PDF-export.
+
+A mezőséma az `emit/schema.js` fájlban van; a Word-szerkezet az `emit/export-docx.js` fájlban.
+Nincs build lépés: a fájlok közvetlenül kiszolgálhatók (pl. `python3 -m http.server` a repo gyökeréből).
+
 ## Struktúra
 
 ```
 palyazatfigyelo.html      – az app (5 fül: Pályázatok, Jogosultság, Kalkulátor, Ügyfelek, Források)
+emit/                      – EMIT felmérő PWA (schema.js, export-docx.js, app.js, sw.js, vendor/, fonts/)
 index.html                 – átirányítás a palyazatfigyelo.html-re (GitHub Pages gyökér)
 manifest.json, sw.js       – PWA manifest és service worker
 icons/                     – app ikonok (192/512/maskable/apple-touch)

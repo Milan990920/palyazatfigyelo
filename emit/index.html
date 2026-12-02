@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Adatvédelem: a lap semmilyen hálózati kapcsolatot nem nyithat (connect-src csak data: és blob:),
+     minden szkript, stílus és betűtípus az appban van. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src data: blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1F3A5F">
+<meta name="description" content="EMIT felmérő: energiamegtakarítási intézkedési terv helyszíni felmérése és Word-dokumentum készítése. Internet nélkül is működik.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EMIT felmérő">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+<title>EMIT felmérő</title>
+</head>
+<body>
+<div id="app"><p class="boot">Betöltés…</p></div>
+<noscript><p class="boot">Az alkalmazáshoz engedélyezze a JavaScriptet a böngészőben.</p></noscript>
+<script src="vendor/jszip.min.js"></script>
+<script src="vendor/docx.iife.js"></script>
+<script src="schema.js"></script>
+<script src="export-docx.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
