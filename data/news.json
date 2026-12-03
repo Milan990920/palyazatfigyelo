@@ -1,5 +1,35 @@
 [
   {
+    "id": "092b8abb2c2ed7c48c391e92f41ed43e66f1a8ce4dccdca721677cacca8df77d",
+    "sourceId": "allamkincstar",
+    "sourceName": "Magyar Államkincstár",
+    "tier": "official",
+    "title": "Magyar Államkincstár: tartalom módosult",
+    "url": "https://www.allamkincstar.gov.hu/",
+    "publishedAt": "2026-12-03T05:21:04.860Z",
+    "fetchedAt": "2026-12-03T05:20:56.565Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
+    "id": "2e66d2e1cbb4e08dc2babbda1655f3de3044ac5b17cd191c89afc784da4d6966",
+    "sourceId": "neuzrt-oetp",
+    "sourceName": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal",
+    "tier": "official",
+    "title": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal: tartalom módosult",
+    "url": "https://otthonienergiatarolo.neuzrt.hu/",
+    "publishedAt": "2026-12-03T05:21:00.156Z",
+    "fetchedAt": "2026-12-03T05:20:56.565Z",
+    "programs": [
+      "energiatarolo"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
     "id": "6e0335bd5ab2587ef44c88b86e4da90249c27399ce5ee61e88f9ea46b9f97d12",
     "sourceId": "vg",
     "sourceName": "Világgazdaság",
