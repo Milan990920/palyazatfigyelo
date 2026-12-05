@@ -1,5 +1,22 @@
 [
   {
+    "id": "75b06fc39aabf4c94120f8d6f5101a79d90c3902a0db5fd9adb620f1d66f3657",
+    "sourceId": "telex",
+    "sourceName": "Telex",
+    "tier": "press",
+    "title": "Lakáspiac: egyre hosszabb időre adósodunk el, és ezzel az eladók járnak jól",
+    "url": "https://telex.hu/nevertek/2026/12/05/eladosodas-eladok-lakashitel-ingatlan-bankmonitor",
+    "publishedAt": "2026-12-05T16:52:29.000Z",
+    "fetchedAt": "2026-12-05T19:26:11.850Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "37327f5b54acc152d2312d089f40c0ac6537ba8a03c7ae82d8db0fbcd3042ce2",
     "sourceId": "allamkincstar",
     "sourceName": "Magyar Államkincstár",
