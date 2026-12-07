@@ -1,5 +1,39 @@
 [
   {
+    "id": "564b833001443fa4401174b9387b1451a2d77266fd6520f57031efc8ab565157",
+    "sourceId": "neuzrt-oetp",
+    "sourceName": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal",
+    "tier": "official",
+    "title": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal: tartalom módosult",
+    "url": "https://otthonienergiatarolo.neuzrt.hu/",
+    "publishedAt": "2026-12-07T17:20:12.067Z",
+    "fetchedAt": "2026-12-07T17:20:08.481Z",
+    "programs": [
+      "energiatarolo"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
+    "id": "b2a25ea27aaed86e016741bcbb196008b4add161e1acfee5acd0a6be519fb24e",
+    "sourceId": "bankmonitor",
+    "sourceName": "Bankmonitor",
+    "tier": "press",
+    "title": "Négyszeresére ugrott a lakáshitel-igénylések volumene az Otthon Start utolsó két hetében",
+    "url": "https://bankmonitor.hu/mediatar/cikk/negyszeresere-ugrott-a-lakashitel-igenylesek-volumene-az-otthon-start-utolso-ket-heteben/",
+    "publishedAt": "2026-12-07T10:36:06.000Z",
+    "fetchedAt": "2026-12-07T17:20:08.481Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start",
+      "otthon start program",
+      "határidő"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "75b06fc39aabf4c94120f8d6f5101a79d90c3902a0db5fd9adb620f1d66f3657",
     "sourceId": "telex",
     "sourceName": "Telex",
