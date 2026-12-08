@@ -1,5 +1,37 @@
 [
   {
+    "id": "5da7b3bb739da4cce0a619ca610fe5fb623e3ec12ea8738e56274f72ac92cc5d",
+    "sourceId": "neuzrt-oetp",
+    "sourceName": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal",
+    "tier": "official",
+    "title": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal: tartalom módosult",
+    "url": "https://otthonienergiatarolo.neuzrt.hu/",
+    "publishedAt": "2026-12-08T16:56:53.633Z",
+    "fetchedAt": "2026-12-08T16:56:49.065Z",
+    "programs": [
+      "energiatarolo"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
+    "id": "a7b58fc593858c12f76fa3d075c8c850d06e1128c668bfd954b2eac3add1a50e",
+    "sourceId": "vg",
+    "sourceName": "Világgazdaság",
+    "tier": "press",
+    "title": "Kőkemény vizsgán van túl a Wekerle Plusz: ítéletet mondtak a bankok – feketén fehéren látszik, mit hozott a Tisza-kormány otthonteremtési programja",
+    "url": "https://www.vg.hu/penz-es-tokepiac/2026/12/wekerle-plusz-bank-otp-mbh-erste-raiffeisen-otthon-start",
+    "publishedAt": "2026-12-08T07:00:40.000Z",
+    "fetchedAt": "2026-12-08T16:56:49.065Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "cfd72ac4d5f0e02f072da391d13cb334f75accebee5d1715c193dd73110f7141",
     "sourceId": "penzcentrum",
     "sourceName": "Pénzcentrum",
