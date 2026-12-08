@@ -1,5 +1,23 @@
 [
   {
+    "id": "cfd72ac4d5f0e02f072da391d13cb334f75accebee5d1715c193dd73110f7141",
+    "sourceId": "penzcentrum",
+    "sourceName": "Pénzcentrum",
+    "tier": "press",
+    "title": "Az utolsó pillanatban kapcsoltak a magyar lakásvásárlók: hatalmas rohammal zárult az Otthon Start",
+    "url": "https://www.penzcentrum.hu/otthon/20261207/az-utolso-pillanatban-kapcsoltak-a-magyar-lakasvasarlok-hatalmas-rohammal-zarult-az-otthon-start-1210327",
+    "publishedAt": "2026-12-07T19:02:00.000Z",
+    "fetchedAt": "2026-12-08T00:39:25.173Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start",
+      "határidő"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "564b833001443fa4401174b9387b1451a2d77266fd6520f57031efc8ab565157",
     "sourceId": "neuzrt-oetp",
     "sourceName": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal",
