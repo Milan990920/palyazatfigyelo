@@ -1,5 +1,39 @@
 [
   {
+    "id": "8046fb5800abe197dc65ac52e3f2930e8456f409efbd8da3401426df6e8305b1",
+    "sourceId": "hvg",
+    "sourceName": "HVG",
+    "tier": "press",
+    "title": "Ugyanakkora lakásrész, más döntés: a Wekerle Pluszt a párok megkaphatják, az egyedülállók nem",
+    "url": "https://hvg.hu/gazdasag/20261211_wekerle-plusz-program-bankmonitor-parok-es-egyedulallok-kedvezmenyes-hitel-lakashitel",
+    "publishedAt": "2026-12-11T16:47:36.000Z",
+    "fetchedAt": "2026-12-11T22:10:35.108Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
+    "id": "1dd6df41b18fdeb23f8be1cd34b6791a7a233fe82f321ce4505e02eba0c8b0e6",
+    "sourceId": "bankmonitor",
+    "sourceName": "Bankmonitor",
+    "tier": "press",
+    "title": "Érdekes könnyítés a Wekerle Plusznál az Otthon Starthoz képest",
+    "url": "https://bankmonitor.hu/mediatar/cikk/erdekes-konnyites-a-wekerle-plusznal-az-otthon-starthoz-kepest/",
+    "publishedAt": "2026-12-11T07:37:51.000Z",
+    "fetchedAt": "2026-12-11T22:10:35.108Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "b7787231c8aeefcf8d4b497deea71b933a763435a9bd98ed632c0368b7242bd0",
     "sourceId": "allamkincstar",
     "sourceName": "Magyar Államkincstár",
