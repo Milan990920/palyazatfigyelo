@@ -1,5 +1,22 @@
 [
   {
+    "id": "445c16c2d7f12f68c0a47cbcad42fc3fe7a6506bc3fbc2e49d5a3684f0262451",
+    "sourceId": "bankmonitor",
+    "sourceName": "Bankmonitor",
+    "tier": "press",
+    "title": "Kamatkedvezmény, jóváírás, 6 százalék alatti kamat: két fronton is lép az MBH Bank",
+    "url": "https://bankmonitor.hu/mediatar/cikk/kamatkedvezmeny-jovairas-6-szazalek-alatti-kamat-ket-fronton-is-lep-az-mbh-bank/",
+    "publishedAt": "2026-12-14T14:25:38.000Z",
+    "fetchedAt": "2026-12-14T23:00:20.141Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "8046fb5800abe197dc65ac52e3f2930e8456f409efbd8da3401426df6e8305b1",
     "sourceId": "hvg",
     "sourceName": "HVG",
