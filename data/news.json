@@ -1,5 +1,39 @@
 [
   {
+    "id": "c5149523e1364bbbc9e2e14b6d54cebb5cd4820bd3f95ff3682c6c218098cc0a",
+    "sourceId": "vg",
+    "sourceName": "Világgazdaság",
+    "tier": "press",
+    "title": "Végre telepíthetők az otthoni energiatárolók",
+    "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/energiatarolo-otthoni-kapitany-akkumulator-szeleromu",
+    "publishedAt": "2026-12-16T14:42:10.000Z",
+    "fetchedAt": "2026-12-16T16:10:08.114Z",
+    "programs": [
+      "energiatarolo"
+    ],
+    "matched": [
+      "otthoni energiatarolo"
+    ],
+    "kind": "news"
+  },
+  {
+    "id": "793dc23c50514a11f2f15abb6ec302969cd73be416b2f2922082416be41e29ba",
+    "sourceId": "hvg",
+    "sourceName": "HVG",
+    "tier": "press",
+    "title": "„A Wekerle Plusz lakásprogram átgondoltabb, mint az Otthon Start volt”",
+    "url": "https://hvg.hu/gazdasag/20261216_siskin-ingatlanfejleszto-30-ev-csizy-dezso-stanislav-ryzhov-budai-walzer-lakopark",
+    "publishedAt": "2026-12-16T13:45:21.000Z",
+    "fetchedAt": "2026-12-16T16:10:08.114Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "445c16c2d7f12f68c0a47cbcad42fc3fe7a6506bc3fbc2e49d5a3684f0262451",
     "sourceId": "bankmonitor",
     "sourceName": "Bankmonitor",
