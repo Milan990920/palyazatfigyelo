@@ -1,5 +1,22 @@
 [
   {
+    "id": "466fd7114670ae588d7e2e1f246f3ad0444bec515ed26a96016571422ab8e6d1",
+    "sourceId": "bankmonitor",
+    "sourceName": "Bankmonitor",
+    "tier": "press",
+    "title": "Miközben mindenki az Otthon Startra figyelt, a magyarok percenként 3 millió forintnyi személyi kölcsönt vettek fel",
+    "url": "https://bankmonitor.hu/mediatar/cikk/mikozben-mindenki-az-otthon-startra-figyelt-a-magyarok-percenkent-3-millio-forintnyi-szemelyi-kolcsont-vettek-fel/",
+    "publishedAt": "2026-12-17T07:06:06.000Z",
+    "fetchedAt": "2026-12-17T11:48:21.577Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "c5149523e1364bbbc9e2e14b6d54cebb5cd4820bd3f95ff3682c6c218098cc0a",
     "sourceId": "vg",
     "sourceName": "Világgazdaság",
