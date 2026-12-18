@@ -1,5 +1,20 @@
 [
   {
+    "id": "689b9c71e79ec35d08013580bc32844f0d37d9ace480cd9d5affc474a919313f",
+    "sourceId": "allamkincstar",
+    "sourceName": "Magyar Államkincstár",
+    "tier": "official",
+    "title": "Magyar Államkincstár: tartalom módosult",
+    "url": "https://www.allamkincstar.gov.hu/",
+    "publishedAt": "2026-12-18T11:29:16.951Z",
+    "fetchedAt": "2026-12-18T11:29:07.875Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
     "id": "466fd7114670ae588d7e2e1f246f3ad0444bec515ed26a96016571422ab8e6d1",
     "sourceId": "bankmonitor",
     "sourceName": "Bankmonitor",
