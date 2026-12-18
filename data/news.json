@@ -1,5 +1,20 @@
 [
   {
+    "id": "33df86d984daf5263c6de535cf04393d568aaf133b61e3c66e13e32ed862310c",
+    "sourceId": "neuzrt-oetp",
+    "sourceName": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal",
+    "tier": "official",
+    "title": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal: tartalom módosult",
+    "url": "https://otthonienergiatarolo.neuzrt.hu/",
+    "publishedAt": "2026-12-18T16:52:12.600Z",
+    "fetchedAt": "2026-12-18T16:52:05.549Z",
+    "programs": [
+      "energiatarolo"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
     "id": "689b9c71e79ec35d08013580bc32844f0d37d9ace480cd9d5affc474a919313f",
     "sourceId": "allamkincstar",
     "sourceName": "Magyar Államkincstár",
