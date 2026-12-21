@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-21T13:19:59.700Z",
+  "runAt": "2026-12-21T20:22:02.380Z",
   "results": [
     {
       "id": "magyar-kozlony",
@@ -13,8 +13,8 @@
       "matchedKeywords": [],
       "newItemCount": 0,
       "error": "fetch failed (indoka: SELF_SIGNED_CERT_IN_CHAIN)",
-      "consecutiveFailures": 9,
-      "checkedAt": "2026-12-21T13:19:59.704Z"
+      "consecutiveFailures": 10,
+      "checkedAt": "2026-12-21T20:22:02.384Z"
     },
     {
       "id": "palyazat-gov",
@@ -28,8 +28,8 @@
       "matchedKeywords": [],
       "newItemCount": 0,
       "error": "fetch failed (indoka: ECONNREFUSED)",
-      "consecutiveFailures": 13,
-      "checkedAt": "2026-12-21T13:20:01.463Z"
+      "consecutiveFailures": 14,
+      "checkedAt": "2026-12-21T20:22:04.790Z"
     },
     {
       "id": "mfb-pontok-plusz",
@@ -43,8 +43,8 @@
       "matchedKeywords": [],
       "newItemCount": 0,
       "error": "fetch failed (indoka: UNABLE_TO_VERIFY_LEAF_SIGNATURE)",
-      "consecutiveFailures": 96,
-      "checkedAt": "2026-12-21T13:20:01.958Z"
+      "consecutiveFailures": 97,
+      "checkedAt": "2026-12-21T20:22:05.352Z"
     },
     {
       "id": "neuzrt-oetp",
@@ -59,7 +59,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:02.777Z"
+      "checkedAt": "2026-12-21T20:22:06.456Z"
     },
     {
       "id": "kormany-energiaugyi",
@@ -74,7 +74,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:04.808Z"
+      "checkedAt": "2026-12-21T20:22:07.919Z"
     },
     {
       "id": "allamkincstar",
@@ -83,13 +83,13 @@
       "method": "page",
       "url": "https://www.allamkincstar.gov.hu/",
       "status": "ok",
-      "changed": true,
-      "keywordHit": true,
+      "changed": false,
+      "keywordHit": false,
       "matchedKeywords": [],
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:08.517Z"
+      "checkedAt": "2026-12-21T20:22:11.889Z"
     },
     {
       "id": "otthon-start-program",
@@ -104,7 +104,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:13.688Z"
+      "checkedAt": "2026-12-21T20:22:18.983Z"
     },
     {
       "id": "mehi",
@@ -119,7 +119,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:14.651Z"
+      "checkedAt": "2026-12-21T20:22:22.280Z"
     },
     {
       "id": "energiaklub",
@@ -134,7 +134,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:15.898Z"
+      "checkedAt": "2026-12-21T20:22:23.640Z"
     },
     {
       "id": "portfolio",
@@ -149,7 +149,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:16.755Z"
+      "checkedAt": "2026-12-21T20:22:24.981Z"
     },
     {
       "id": "vg",
@@ -164,7 +164,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:17.466Z"
+      "checkedAt": "2026-12-21T20:22:25.817Z"
     },
     {
       "id": "hvg",
@@ -179,7 +179,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:17.890Z"
+      "checkedAt": "2026-12-21T20:22:26.427Z"
     },
     {
       "id": "telex",
@@ -187,14 +187,14 @@
       "tier": "press",
       "method": "rss",
       "url": "https://telex.hu/",
-      "status": "ok",
+      "status": "error",
       "changed": false,
       "keywordHit": false,
       "matchedKeywords": [],
       "newItemCount": 0,
-      "error": null,
-      "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:18.116Z"
+      "error": "HTTP 403",
+      "consecutiveFailures": 1,
+      "checkedAt": "2026-12-21T20:22:26.840Z"
     },
     {
       "id": "index",
@@ -209,7 +209,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:18.887Z"
+      "checkedAt": "2026-12-21T20:22:27.056Z"
     },
     {
       "id": "bankmonitor",
@@ -218,15 +218,13 @@
       "method": "rss",
       "url": "https://bankmonitor.hu/",
       "status": "ok",
-      "changed": true,
-      "keywordHit": true,
-      "matchedKeywords": [
-        "otthon start"
-      ],
-      "newItemCount": 3,
+      "changed": false,
+      "keywordHit": false,
+      "matchedKeywords": [],
+      "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:20.155Z"
+      "checkedAt": "2026-12-21T20:22:28.878Z"
     },
     {
       "id": "penzcentrum",
@@ -241,7 +239,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:20:20.589Z"
+      "checkedAt": "2026-12-21T20:22:29.663Z"
     },
     {
       "id": "google-news-search",
@@ -256,7 +254,7 @@
       "newItemCount": 0,
       "error": null,
       "consecutiveFailures": 0,
-      "checkedAt": "2026-12-21T13:19:59.700Z"
+      "checkedAt": "2026-12-21T20:22:02.380Z"
     },
     {
       "id": "palyaz",
@@ -264,14 +262,14 @@
       "tier": "aggregator",
       "method": "rss",
       "url": "https://palyaz.hu/",
-      "status": "error",
+      "status": "ok",
       "changed": false,
       "keywordHit": false,
       "matchedKeywords": [],
       "newItemCount": 0,
-      "error": "HTTP 415",
-      "consecutiveFailures": 1,
-      "checkedAt": "2026-12-21T13:20:21.413Z"
+      "error": null,
+      "consecutiveFailures": 0,
+      "checkedAt": "2026-12-21T20:22:30.713Z"
     },
     {
       "id": "palyazatok-org",
@@ -279,23 +277,23 @@
       "tier": "aggregator",
       "method": "rss",
       "url": "https://palyazatok.org/",
-      "status": "error",
+      "status": "ok",
       "changed": false,
       "keywordHit": false,
       "matchedKeywords": [],
       "newItemCount": 0,
-      "error": "HTTP 415",
-      "consecutiveFailures": 1,
-      "checkedAt": "2026-12-21T13:20:22.125Z"
+      "error": null,
+      "consecutiveFailures": 0,
+      "checkedAt": "2026-12-21T20:22:31.936Z"
     }
   ],
   "summary": {
     "total": 18,
-    "changedCount": 2,
-    "keywordHitCount": 2,
-    "errorCount": 5,
+    "changedCount": 0,
+    "keywordHitCount": 0,
+    "errorCount": 4,
     "staleCount": 3,
-    "newsItemCount": 1
+    "newsItemCount": 0
   },
   "staleAlerts": [
     {
@@ -303,25 +301,25 @@
       "name": "Magyar Közlöny",
       "url": "https://magyarkozlony.hu/",
       "tier": "official",
-      "consecutiveFailures": 9
+      "consecutiveFailures": 10
     },
     {
       "id": "palyazat-gov",
       "name": "Pályázat.gov.hu",
       "url": "https://www.palyazat.gov.hu/",
       "tier": "official",
-      "consecutiveFailures": 13
+      "consecutiveFailures": 14
     },
     {
       "id": "mfb-pontok-plusz",
       "name": "MFB Pont Plusz",
       "url": "https://www.mfb.hu/mfb-pontok-plusz",
       "tier": "official",
-      "consecutiveFailures": 96
+      "consecutiveFailures": 97
     }
   ],
   "newsByTier": {
-    "official": 1,
+    "official": 0,
     "press": 0,
     "aggregator": 0
   },
