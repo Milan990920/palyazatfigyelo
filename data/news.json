@@ -1,5 +1,20 @@
 [
   {
+    "id": "d2c8272c5a0c1a2fa37c64875f5fbb5289bc5bb90647aed93ab7af64dd83fff8",
+    "sourceId": "allamkincstar",
+    "sourceName": "Magyar Államkincstár",
+    "tier": "official",
+    "title": "Magyar Államkincstár: tartalom módosult",
+    "url": "https://www.allamkincstar.gov.hu/",
+    "publishedAt": "2026-12-21T13:20:08.517Z",
+    "fetchedAt": "2026-12-21T13:19:59.700Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [],
+    "kind": "page-change"
+  },
+  {
     "id": "33df86d984daf5263c6de535cf04393d568aaf133b61e3c66e13e32ed862310c",
     "sourceId": "neuzrt-oetp",
     "sourceName": "Nemzeti Energetikai Ügynökség – Otthoni Energiatároló Program aloldal",
