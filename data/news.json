@@ -1,5 +1,23 @@
 [
   {
+    "id": "eaf63d816f2272654cee3299df1fddd051d771ea9a9b952b681524d833744a8b",
+    "sourceId": "hvg",
+    "sourceName": "HVG",
+    "tier": "press",
+    "title": "Megvonják az állami támogatást a Mészáros-féle MBH Bank egyik kutatási programjától",
+    "url": "https://hvg.hu/gazdasag/20261230_allami-tamogatasok-magyar-kozlony",
+    "publishedAt": "2026-12-30T21:14:02.000Z",
+    "fetchedAt": "2026-12-31T13:18:36.222Z",
+    "programs": [
+      "videki-otthonfelujitas"
+    ],
+    "matched": [
+      "otthon start",
+      "otthon start program"
+    ],
+    "kind": "news"
+  },
+  {
     "id": "d2c8272c5a0c1a2fa37c64875f5fbb5289bc5bb90647aed93ab7af64dd83fff8",
     "sourceId": "allamkincstar",
     "sourceName": "Magyar Államkincstár",
